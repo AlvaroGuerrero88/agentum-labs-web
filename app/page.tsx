@@ -3,7 +3,7 @@ import { Hero } from "@/components/sections/Hero";
 import { Services } from "@/components/sections/Services";
 import { Plans } from "@/components/sections/Plans";
 import { Testimonials } from "@/components/sections/Testimonials";
-import { CTA } from "@/components/sections/CTA";
+import { ContactForm } from "@/components/sections/ContactForm";
 import { Footer } from "@/components/layout/Footer";
 
 export default function Home() {
@@ -39,7 +39,7 @@ export default function Home() {
       <Services />
       <Plans />
       <Testimonials />
-      <CTA />
+      <ContactForm />
       <Footer />
     </main>
   );
