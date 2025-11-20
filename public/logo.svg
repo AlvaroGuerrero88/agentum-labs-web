@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="gradTriFinal" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#8b5cf6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#06b6d4;stop-opacity:1" />
+    </linearGradient>
+    <filter id="neonGlowFinal" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Tech/Circuit Borders - The Triangle Itself -->
+  <!-- Left Side -->
+  <path d="M12 82 L50 10" stroke="url(#gradTriFinal)" stroke-width="4" stroke-linecap="round" filter="url(#neonGlowFinal)" />
+  
+  <!-- Right Side -->
+  <path d="M50 10 L88 82" stroke="url(#gradTriFinal)" stroke-width="4" stroke-linecap="round" filter="url(#neonGlowFinal)" />
+  
+  <!-- Bottom Side (Fragmented) -->
+  <path d="M15 82 L40 82" stroke="url(#gradTriFinal)" stroke-width="4" stroke-linecap="round" filter="url(#neonGlowFinal)" />
+  <path d="M60 82 L85 82" stroke="url(#gradTriFinal)" stroke-width="4" stroke-linecap="round" filter="url(#neonGlowFinal)" />
+  
+  <!-- Subtle corner accents -->
+  <circle cx="50" cy="10" r="2" fill="#ffffff" filter="url(#neonGlowFinal)" />
+  <circle cx="12" cy="82" r="2" fill="#ffffff" filter="url(#neonGlowFinal)" />
+  <circle cx="88" cy="82" r="2" fill="#ffffff" filter="url(#neonGlowFinal)" />
+
+</svg>
