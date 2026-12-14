@@ -1,5 +1,6 @@
 "use client";
 
+import { whatsappUrl } from "@/lib/contact";
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
@@ -20,28 +21,27 @@ export function Hero() {
                     transition={{ duration: 0.8 }}
                 >
                     <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight text-white mb-6">
-                        Agentes de IA que <br />
+                        Webs y plataformas a medida <br />
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">
-                            transforman tu negocio
+                            para hacer crecer tu negocio
                         </span>
                     </h1>
                     <p className="text-lg md:text-xl text-gray-400 max-w-2xl mx-auto mb-8">
-                        Automatiza ventas, atención al cliente y procesos administrativos con
-                        inteligencia artificial de última generación.
+                        Diseñamos webs y plataformas que trabajan por tu negocio. Tu web, lista en 5 días.
                     </p>
                     <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                         <Link
-                            href="https://wa.me/51942373416?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20demo%20de%20sus%20agentes%20de%20IA"
+                            href={whatsappUrl}
                             target="_blank"
                             rel="noopener noreferrer"
                             className="group bg-white text-black px-8 py-3 rounded-full font-semibold hover:bg-gray-200 transition-all flex items-center gap-2"
                         >
-                            Agendar Demo
+                            Hablemos por WhatsApp
                             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                         </Link>
-                        <button className="px-8 py-3 rounded-full font-semibold text-white border border-white/20 hover:bg-white/10 transition-all">
-                            Ver Servicios
-                        </button>
+                        <Link href="#planes" className="px-8 py-3 rounded-full font-semibold text-white border border-white/20 hover:bg-white/10 transition-all">
+                            Ver planes
+                        </Link>
                     </div>
                 </motion.div>
             </div>

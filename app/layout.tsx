@@ -8,14 +8,17 @@ const inter = Inter({
   subsets: ["latin"],
 });
 
+const title = "Agentum Labs | Webs y plataformas a medida";
+const description = "Creamos webs, plataformas a medida y automatizaciones con IA para mypes, empresas e instituciones educativas en Lima. Entregamos en días, no en meses.";
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://agentumlabs.com"), // Replace with your actual domain
   title: {
-    default: "Agentum Labs | Agentes de IA para tu Negocio",
+    default: title,
     template: "%s | Agentum Labs",
   },
-  description: "Transformamos tu negocio con agentes de inteligencia artificial avanzados para ventas, atención al cliente y automatización. Soluciones de IA a medida.",
-  keywords: ["Inteligencia Artificial", "Agentes IA", "Automatización", "Chatbots", "Ventas", "Atención al Cliente", "Agentum Labs", "IA Perú", "Software IA"],
+  description,
+  keywords: ["Diseño web en Lima", "Plataformas a medida", "Automatización con IA", "Agentum Labs"],
   authors: [{ name: "Agentum Labs" }],
   creator: "Agentum Labs",
   publisher: "Agentum Labs",
@@ -30,8 +33,8 @@ export const metadata: Metadata = {
     apple: "/logo.svg",
   },
   openGraph: {
-    title: "Agentum Labs | Agentes de IA para tu Negocio",
-    description: "Potencia tu empresa con agentes de IA que trabajan 24/7. Automatiza ventas y soporte con tecnología de punta.",
+    title: title,
+    description,
     url: "https://agentumlabs.com", // Replace with actual URL when deployed
     siteName: "Agentum Labs",
     images: [
@@ -47,8 +50,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Agentum Labs | Agentes de IA",
-    description: "Automatiza tu negocio con Agentes de Inteligencia Artificial.",
+    title: title,
+    description,
     images: ["/logo.svg"], // Ideally a larger OG image
     creator: "@AgentumLabs",
   },

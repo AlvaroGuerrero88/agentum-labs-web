@@ -1,5 +1,6 @@
 "use client";
 
+import { whatsappUrl } from "@/lib/contact";
 import { motion } from "framer-motion";
 import Link from "next/link";
 
@@ -12,7 +13,7 @@ export function WhatsAppButton() {
             className="fixed bottom-8 right-8 z-50"
         >
             <Link
-                href="https://wa.me/51942373416?text=Hola%2C%20vengo%20desde%20la%20web%20de%20Agentum%20Labs%20y%20me%20gustar%C3%ADa%20conocer%20m%C3%A1s%20sobre%20sus%20agentes%20de%20IA"
+                href={whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-center w-16 h-16 bg-[#25D366] rounded-full shadow-lg hover:bg-[#20bd5a] transition-colors hover:shadow-[0_0_20px_rgba(37,211,102,0.5)]"

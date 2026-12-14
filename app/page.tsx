@@ -1,8 +1,8 @@
+import { internationalPhone } from "@/lib/contact";
 import { Header } from "@/components/layout/Header";
 import { Hero } from "@/components/sections/Hero";
-import { Services } from "@/components/sections/Services";
+import { Services, Process } from "@/components/sections/Services";
 import { Plans } from "@/components/sections/Plans";
-import { Testimonials } from "@/components/sections/Testimonials";
 import { ContactForm } from "@/components/sections/ContactForm";
 import { Footer } from "@/components/layout/Footer";
 
@@ -13,10 +13,10 @@ export default function Home() {
     name: "Agentum Labs",
     url: "https://agentumlabs.com",
     logo: "https://agentumlabs.com/logo.svg",
-    description: "Agencia de Inteligencia Artificial especializada en agentes para ventas y atención al cliente.",
+    description: "Webs, plataformas a medida y automatizaciones con IA para mypes, empresas e instituciones educativas en Lima.",
     contactPoint: {
       "@type": "ContactPoint",
-      telephone: "+51942373416",
+      telephone: internationalPhone,
       contactType: "sales",
       areaServed: "PE",
       availableLanguage: "Spanish",
@@ -38,7 +38,7 @@ export default function Home() {
       <Hero />
       <Services />
       <Plans />
-      <Testimonials />
+      <Process />
       <ContactForm />
       <Footer />
     </main>

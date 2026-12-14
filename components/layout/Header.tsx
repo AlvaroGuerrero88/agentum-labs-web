@@ -1,5 +1,6 @@
 "use client";
 
+import { whatsappUrl } from "@/lib/contact";
 import Image from "next/image";
 import Link from "next/link";
 import { Menu } from "lucide-react";
@@ -13,7 +14,6 @@ export function Header() {
     const navItems = [
         { name: "Servicios", href: "#servicios" },
         { name: "Planes", href: "#planes" },
-        { name: "Testimonios", href: "#testimonios" },
     ];
 
     return (
@@ -40,7 +40,7 @@ export function Header() {
                         </Link>
                     ))}
                     <Link
-                        href="https://wa.me/51942373416?text=Hola%2C%20vengo%20desde%20la%20web%20de%20Agentum%20Labs%20y%20me%20gustar%C3%ADa%20conocer%20m%C3%A1s%20sobre%20sus%20agentes%20de%20IA"
+                        href={whatsappUrl}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="bg-primary hover:bg-primary/90 text-white px-4 py-2 rounded-full text-sm font-medium transition-colors"
@@ -78,7 +78,7 @@ export function Header() {
                             </Link>
                         ))}
                         <Link
-                            href="https://wa.me/51942373416?text=Hola%2C%20vengo%20desde%20la%20web%20de%20Agentum%20Labs%20y%20me%20gustar%C3%ADa%20conocer%20m%C3%A1s%20sobre%20sus%20agentes%20de%20IA"
+                            href={whatsappUrl}
                             target="_blank"
                             rel="noopener noreferrer"
                             className="bg-primary text-white px-4 py-2 rounded-full text-sm font-medium w-full text-center"

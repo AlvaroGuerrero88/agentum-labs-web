@@ -1,9 +1,9 @@
 "use client";
 
+import { whatsappUrl } from "@/lib/contact";
 import { motion } from "framer-motion";
 import { Send } from "lucide-react";
 import { useState } from "react";
-import { cn } from "@/lib/utils";
 
 export function ContactForm() {
     const [formData, setFormData] = useState({
@@ -25,8 +25,8 @@ export function ContactForm() {
     const handleSubmit = (e: React.FormEvent) => {
         e.preventDefault();
         // Construct WhatsApp message
-        const text = `Hola, soy ${formData.name} de ${formData.country}.%0A%0A*Email:* ${formData.email}%0A*WhatsApp:* ${formData.whatsapp}%0A%0A*Consulta:* ${formData.message}`;
-        const url = `https://wa.me/51942373416?text=${text}`;
+        const text = `Hola, soy ${formData.name} de ${formData.country}.\n\n*Email:* ${formData.email}\n*WhatsApp:* ${formData.whatsapp}\n\n*Consulta:* ${formData.message}`;
+        const url = `${whatsappUrl}?text=${encodeURIComponent(text)}`;
         window.open(url, "_blank");
     };
 
@@ -46,7 +46,7 @@ export function ContactForm() {
                         viewport={{ once: true }}
                         className="text-3xl md:text-5xl font-bold text-white mb-6"
                     >
-                        ¿Listo para Transformar tu Negocio?
+                        Contacto
                     </motion.h2>
                     <motion.p
                         initial={{ opacity: 0, y: 20 }}
@@ -55,8 +55,7 @@ export function ContactForm() {
                         viewport={{ once: true }}
                         className="text-xl text-gray-400"
                     >
-                        Agenda una consultoría gratuita para descubrir cómo Agentum Labs puede
-                        implementar tu primer agente de IA.
+                        Cuéntanos qué necesitas y conversemos por WhatsApp sobre tu proyecto.
                     </motion.p>
                 </div>
 
@@ -156,17 +155,26 @@ export function ContactForm() {
                             value={formData.message}
                             onChange={handleChange}
                             className="w-full bg-black/50 border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-primary transition-colors resize-none"
-                            placeholder="Quiero automatizar mis ventas..."
+                            placeholder="Necesito una web para mi negocio..."
                         />
                     </div>
 
+                    <p className="text-sm text-gray-400 mb-6">
+                        Antes de enviar tu consulta, revisa nuestra <a href="#privacidad" className="text-primary">política de privacidad</a>.
+                    </p>
                     <button
                         type="submit"
                         className="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-lg transition-all hover:scale-[1.02] flex items-center justify-center gap-2"
                     >
-                        Agendar Consultoría Gratis
+                        Enviar por WhatsApp
                         <Send className="w-5 h-5" />
                     </button>
+                    <div id="privacidad" className="text-sm text-gray-400 mt-4">
+                        <h3 className="font-semibold text-white">Política de privacidad del formulario</h3>
+                        <p>El formulario abre WhatsApp con tu nombre, país, correo, teléfono y consulta.
+                            Puedes revisar el mensaje antes de enviarlo a Agentum Labs para que responda tu solicitud.
+                            Para consultar, corregir o solicitar la eliminación de tus datos, escríbenos a aguerrero@agentumlabs.com.</p>
+                    </div>
                 </motion.form>
             </div>
         </section>
